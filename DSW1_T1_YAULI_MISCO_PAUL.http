@@ -1,0 +1,6 @@
+@DSW1_T1_YAULI_MISCO_PAUL_HostAddress = http://localhost:5274
+
+GET {{DSW1_T1_YAULI_MISCO_PAUL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
